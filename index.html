@@ -124,10 +124,6 @@
   }
   .hero-visual .caption{margin-top:0.9rem;font-size:0.82rem;color:var(--text-dim);letter-spacing:0.04em;}
 
-  /* profile links under the photo */
-  .hero-links{display:flex;justify-content:center;gap:1rem;margin-top:1rem;}
-  .hero-links a{color:var(--text-dim);font-size:1.15rem;transition:color 0.2s;}
-  .hero-links a:hover{color:var(--accent);}
 
   /* ---------- cards ---------- */
   .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;margin-top:1.5rem;}
@@ -334,12 +330,6 @@
           <div class="avatar-mark">
             <img src="pic2.png" alt="Sandipan Hazra">
           </div>
-          <div class="hero-links">
-            <a href="https://scholar.google.com/citations?user=GF2D1vsAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><i class="fab fa-google-scholar"></i></a>
-            <a href="https://www.researchgate.net/profile/Sandipan-Hazra-3" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate" title="ResearchGate"><i class="fab fa-researchgate"></i></a>
-            <a href="https://arxiv.org/abs/2608.13338" target="_blank" rel="noopener noreferrer" aria-label="arXiv preprint" title="arXiv preprint"><i class="fas fa-file-lines"></i></a>
-            <a href="mailto:hazrasandipan55@gmail.com?subject=Hello%20from%20your%20website" aria-label="Email" title="Email"><i class="fas fa-envelope"></i></a>
-          </div>
         </div>
       </div>
 
@@ -511,9 +501,9 @@
       <div class="content-block">
         <p>I welcome academic correspondence, collaboration inquiries, and questions about my research.</p>
         <div class="contact-row">
-          <div class="contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:hazrasandipan55@gmail.com?subject=Hello%20from%20your%20website">hazrasandipan55@gmail.com</a>
+          <div class="contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:hazrasandipan55@gmail.com">hazrasandipan55@gmail.com</a>
             <span class="mail-alt">
-              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hazrasandipan55@gmail.com&amp;su=Hello%20from%20your%20website" target="_blank" rel="noopener noreferrer"><i class="fab fa-google"></i> Write in Gmail</a>
+              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hazrasandipan55@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-google"></i> Write in Gmail</a>
               <button type="button" id="copyEmail"><i class="fas fa-copy"></i> <span>Copy address</span></button>
             </span></span></div>
           <div class="contact-item"><i class="fas fa-location-dot"></i><span>Department of Physics, IIT Kharagpur<br>Kharagpur, West Bengal 721302, India</span></div>
@@ -521,6 +511,7 @@
         <div class="contact-row">
           <div class="contact-item"><i class="fab fa-google-scholar"></i><span><a href="https://scholar.google.com/citations?user=GF2D1vsAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a></span></div>
           <div class="contact-item"><i class="fab fa-researchgate"></i><span><a href="https://www.researchgate.net/profile/Sandipan-Hazra-3" target="_blank" rel="noopener noreferrer">ResearchGate</a></span></div>
+          <div class="contact-item"><i class="fab fa-linkedin"></i><span><a href="https://www.linkedin.com/in/sandipan-hazra/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span></div>
         </div>
         <div class="contact-row">
           <div class="contact-item"><i class="fas fa-flag"></i><span>Nationality: Indian</span></div>
@@ -533,11 +524,12 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div class="copy">© <span id="year">2026</span> Sandipan Hazra · Department of Physics, IIT Kharagpur</div>
+    <div class="copy">© Sandipan Hazra · Department of Physics, IIT Kharagpur</div>
     <div class="footer-social">
       <a href="https://scholar.google.com/citations?user=GF2D1vsAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><i class="fab fa-google-scholar"></i></a>
       <a href="https://www.researchgate.net/profile/Sandipan-Hazra-3" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate" title="ResearchGate"><i class="fab fa-researchgate"></i></a>
-      <a href="mailto:hazrasandipan55@gmail.com?subject=Hello%20from%20your%20website" aria-label="Email" title="Email"><i class="fas fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/sandipan-hazra/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hazrasandipan55@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Write an email in Gmail" title="Write an email in Gmail"><i class="fas fa-envelope"></i></a>
     </div>
   </div>
 </footer>
@@ -584,8 +576,6 @@
 
   const hash = window.location.hash.replace('#','');
   if(hash && pages[hash]) showPage(hash);
-
-  document.getElementById('year').textContent = new Date().getFullYear();
 
   const copyBtn = document.getElementById('copyEmail');
   if(copyBtn){
