@@ -142,6 +142,7 @@
   }
   .card i{color:var(--accent);font-size:1.2rem;margin-bottom:0.7rem;display:block;transition:transform 0.25s ease;}
   .card:hover i{transform:scale(1.15);}
+  .card.static:hover{transform:none;border-color:var(--line);box-shadow:none;}
   .card h3{font-size:1.2rem;margin-bottom:0.4rem;}
   .card p{font-size:1.02rem;color:var(--text-dim);}
   .card .more{display:inline-block;margin-top:0.5rem;font-size:0.9rem;color:var(--accent);}
@@ -334,21 +335,24 @@
       </div>
 
       <div class="card-grid">
-        <div class="card">
+        <a href="#about" class="card" data-page="about">
           <i class="fas fa-atom"></i>
           <h3>Research Focus</h3>
           <p>Quantum information theory, quantum computing and quantum technology.</p>
-        </div>
-        <div class="card">
+          <span class="more">Read more about me →</span>
+        </a>
+        <a href="#education" class="card" data-page="education">
           <i class="fas fa-medal"></i>
           <h3>Academic Record</h3>
           <p>Institute Silver Medalist (MSc, IIT Kharagpur) and Gold Medalist (BSc Hons., Jadavpur University).</p>
-        </div>
-        <div class="card">
+          <span class="more">View education →</span>
+        </a>
+        <a href="#achievements" class="card" data-page="achievements">
           <i class="fas fa-check-double"></i>
           <h3>National Qualifications</h3>
           <p>CSIR NET JRF, AIR 62 (Dec 2024) and GATE Physics, AIR 299 (2025).</p>
-        </div>
+          <span class="more">View awards &amp; scores →</span>
+        </a>
         <a href="#publications" class="card" data-page="publications">
           <i class="fas fa-file-lines"></i>
           <h3>Latest Preprint</h3>
@@ -362,7 +366,6 @@
   <!-- ABOUT -->
   <section class="page" id="page-about">
     <div class="container">
-      <span class="eyebrow">Profile</span>
       <h2>About Me</h2>
       <hr class="rule">
       <div class="content-block">
@@ -388,7 +391,6 @@
   <!-- EDUCATION -->
   <section class="page" id="page-education">
     <div class="container">
-      <span class="eyebrow">Academic Record</span>
       <h2>Education</h2>
       <hr class="rule">
       <div class="timeline">
@@ -427,12 +429,11 @@
   <!-- ACHIEVEMENTS -->
   <section class="page" id="page-achievements">
     <div class="container">
-      <span class="eyebrow">Recognition</span>
       <h2>Awards &amp; Test Scores</h2>
       <hr class="rule">
 
       <div class="content-block">
-        <div class="card">
+        <div class="card static">
           <h3 style="font-size:0.8rem;color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.8rem;">Awards &amp; Achievements</h3>
           <ul class="num-list">
             <li><span class="idx">01</span><span>JBNSTS Junior Scholar, 2018</span></li>
@@ -464,7 +465,6 @@
   <!-- PUBLICATIONS -->
   <section class="page" id="page-publications">
     <div class="container">
-      <span class="eyebrow">Research Output</span>
       <h2>Publications</h2>
       <hr class="rule">
 
@@ -495,7 +495,6 @@
   <!-- CONTACT -->
   <section class="page" id="page-contact">
     <div class="container">
-      <span class="eyebrow">Get in touch</span>
       <h2>Contact</h2>
       <hr class="rule">
       <div class="content-block">
